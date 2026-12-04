@@ -1,0 +1,11 @@
+order_id,date,customer,product,quantity,unit_price
+1001,2026-09-01,  Ana Lopez ,Coffee Beans,2,12.50
+1002,2026-09-01,BEN CARTER,tea box,1,8.00
+1003,02/09/2026,ana lopez,Coffee Beans,3,12.50
+1004,2026-09-02,Chloe Kim,Mug,,6.75
+1005,2026-09-03,Ben Carter,Coffee Beans,1,twelve
+1002,2026-09-01,BEN CARTER,tea box,1,8.00
+1006,2026-09-03,,Mug,2,6.75
+1007,04/09/2026,Diego Ruiz, TEA BOX ,4,8.00
+1008,2026-09-05,Chloe Kim,coffee beans,2,12.5
+1009,2026-09-05,Diego Ruiz,Mug,-1,6.75
